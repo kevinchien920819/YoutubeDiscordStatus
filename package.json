@@ -1,0 +1,25 @@
+{
+  "name": "youtube-discord-status",
+  "version": "0.1.0",
+  "description": "Discord Rich Presence for YouTube and YouTube Music browser tabs",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "check": "node --check src/main.js && node --check src/index.js && node --check src/config.js && node --check src/activity.js && node --check src/presence-state.js && node --check src/server.js && node --check src/discord-presence.js && node --check src/platform-discord-presence.js && node --check extension/src/background.js && node --check extension/src/content.js && node --check scripts/build-firefox-extension.js",
+    "build:firefox": "node scripts/build-firefox-extension.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "discord",
+    "rich-presence",
+    "youtube",
+    "youtube-music",
+    "webextension"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord-rpc": "^4.0.1",
+    "dotenv": "^16.4.5"
+  }
+}
